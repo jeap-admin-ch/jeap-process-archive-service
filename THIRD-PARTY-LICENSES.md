@@ -75,9 +75,6 @@ Apache License Version 2.0
  * docker-java-api - [com.github.docker-java:docker-java-api](https://github.com/docker-java/docker-java)
  * docker-java-transport - [com.github.docker-java:docker-java-transport](https://github.com/docker-java/docker-java)
  * docker-java-transport-zerodep - [com.github.docker-java:docker-java-transport-zerodep](https://github.com/docker-java/docker-java)
- * btf - [com.github.java-json-tools:btf](https://github.com/java-json-tools/btf)
- * jackson-coreutils - [com.github.java-json-tools:jackson-coreutils](https://github.com/java-json-tools/jackson-coreutils)
- * msg-simple - [com.github.java-json-tools:msg-simple](https://github.com/java-json-tools/msg-simple)
  * JCIP Annotations under Apache License - [com.github.stephenc.jcip:jcip-annotations](http://stephenc.github.com/jcip-annotations)
  * proto-google-common-protos - [com.google.api.grpc:proto-google-common-protos](https://github.com/googleapis/java-iam/proto-google-common-protos)
  * FindBugs-jsr305 - [com.google.code.findbugs:jsr305](http://findbugs.sourceforge.net/)
@@ -541,13 +538,6 @@ LGPL-2.1-or-later
 -------------------------------
 
  * Java Native Access - [net.java.dev.jna:jna](https://github.com/java-native-access/jna)
-
-Lesser General Public License, version 3 or greater
--------------------------------
-
- * btf - [com.github.java-json-tools:btf](https://github.com/java-json-tools/btf)
- * jackson-coreutils - [com.github.java-json-tools:jackson-coreutils](https://github.com/java-json-tools/jackson-coreutils)
- * msg-simple - [com.github.java-json-tools:msg-simple](https://github.com/java-json-tools/msg-simple)
 
 MIT License
 -------------------------------

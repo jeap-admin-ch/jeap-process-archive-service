@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [24.29.0] - 2026-12-01
+
+### Security
+- `jeap-process-archive-avro-validator`, `jeap-process-archive-type-registry`: removed the unused `com.github.java-json-tools:jackson-coreutils` dependency (and its transitive `msg-simple` and `btf`), which Snyk reports with CVE-2026-86321 (SSRF in `JsonLoader.fromURL`) and for which no fixed version exists. The library was not called anywhere, so the service was not affected.
+
 ## [24.28.0] - 2026-11-29
 
 ### Dependencies
