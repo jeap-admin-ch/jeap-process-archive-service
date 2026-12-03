@@ -33,8 +33,37 @@ public class CatalogArtifactListener implements ArtifactArchivedListener {
     public void onArtifactArchived(ArchivedArtifact archivedArtifact) {
         // e.g. register the artifact in a catalog
     }
+
+    @Override
+    public void archivedArtifactTypesDeclared(Set<ArchivedArtifactType> archivedArtifactTypes) {
+        // optional: e.g. verify that the catalog accepts the reference ID types of all archive types
+    }
 }
 ```
+
+### Declared archive types
+
+`archivedArtifactTypesDeclared` lets a listener validate the types of the artifacts an instance will archive before
+it processes any message, for example the reference ID types against an external registry:
+
+- **When:** once at startup, after the archive types have been loaded and before the Kafka message consumers are
+  started (they start on Spring Boot's `ApplicationStartedEvent`). This also holds with
+  `spring.main.lazy-initialization=true`. Every `ArtifactArchivedListener` bean is invoked.
+- **What:** all [archive types](archive-types.md) known to the instance, i.e. the Avro archive types registered by an
+  `ArchiveTypeProvider` and the archive types defined in `jeap.processarchive.registry.types`. An
+  `ArchivedArtifactType` consists of `system`, `name`, `version` and `referenceIdType`. Every `ArchivedArtifact` of an
+  archive type carries its `referenceIdType`. Several archive types (e.g. the versions of an archive type) can share
+  the same reference ID type.
+- **Feature flags:** the archive types are reported regardless of the
+  [publication feature flags](#publication-feature-flag) of the message configurations. The archive type of an
+  artifact is only determined when a message is processed (by the archive data provider, or by the remote data
+  endpoint for `uri` configurations), so an archive type is not linked to a message configuration and its feature
+  flag. Reporting all archive types ensures that a listener also verifies the types of artifacts which are only
+  announced once a feature flag is activated.
+- **Failure:** if the method throws an exception, the startup of the instance is aborted, and the listeners following
+  it are not invoked.
+
+The method has a no-op default implementation, existing listeners are unaffected.
 
 ## SharedArchivedArtifactVersionCreatedEvent
 

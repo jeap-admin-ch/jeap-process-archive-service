@@ -16,6 +16,12 @@ jeap:
           system: JME
           expiration-days: 30
           reference-id-type: ch.admin.bit.jeap.audit.type.JmeDecreeArtifact
+        # Only defined in the configuration (no Avro archive type on the classpath)
+        - archive-type: ConfigModeOnlyType
+          version: 1
+          system: JME
+          expiration-days: 30
+          reference-id-type: ch.admin.bit.jeap.audit.type.JmeConfigModeOnlyArtifact
     objectstorage:
       storage:
         bucket: testbucket

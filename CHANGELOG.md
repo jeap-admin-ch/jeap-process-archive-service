@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [24.32.0] - 2026-12-03
+
+### Added
+- Plugin API: new startup callback `ArtifactArchivedListener.archivedArtifactTypesDeclared(Set<ArchivedArtifactType>)`,
+  invoked once before any message is consumed with all archive types known to the instance (system, name, version and
+  reference ID type), from both an `ArchiveTypeProvider` and the configuration. A listener can use it to validate the
+  types of the artifacts the instance will archive, e.g. the reference ID types; an exception aborts the startup.
+- The method has a no-op default implementation, existing listeners are unaffected.
+
 ## [24.31.0] - 2026-12-02
 
 ### Dependencies
