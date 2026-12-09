@@ -28,18 +28,18 @@
     <parent>
         <groupId>ch.admin.bit.jeap</groupId>
         <artifactId>jeap-spring-boot-parent</artifactId>
-        <version>42.2.0</version>
+        <version>42.5.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
     <artifactId>jeap-process-archive-service-parent</artifactId>
     <name>${project.groupId}:${project.artifactId}</name>
-    <version>26.0.0-SNAPSHOT</version>
+    <version>26.1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
     <description>JEAP Process Archive Service</description>
 
     <properties>
-        <jeap-process-archive-reader.version>10.0.0</jeap-process-archive-reader.version>
+        <jeap-process-archive-reader.version>10.1.0</jeap-process-archive-reader.version>
         <avro-maven-plugin.version>1.12.2</avro-maven-plugin.version>
         <checker-qual.version>4.5.0</checker-qual.version>
 
@@ -77,93 +77,93 @@
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-domain</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-type-registry</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-adapter-crypto</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-config-repository</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-config-type-repository</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-adapter-kafka</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-adapter-db</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
                 <optional>true</optional>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-plugin-api</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-avro-validator</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-adapter-objectstorage</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-remote-data-provider</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-web</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-service</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-adapter-rest-api</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-adapter-opensearch</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-service-instance</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-test-types</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>ch.admin.bit.jeap</groupId>
                 <artifactId>jeap-process-archive-adapter-kafka-test</artifactId>
-                <version>26.0.0-SNAPSHOT</version>
+                <version>26.1.0-SNAPSHOT</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.maven.plugin-testing</groupId>
