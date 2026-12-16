@@ -35,7 +35,8 @@ import static org.assertj.core.api.Assertions.assertThat;
         "ch.admin.bit.jeap.messaging.transactionaloutbox.messaging.OutboxMessagingConfig",
         "ch.admin.bit.jeap.messaging.transactionaloutbox.metrics.OutboxMetricsConfig",
         "ch.admin.bit.jeap.messaging.transactionaloutbox.scheduling.OutboxSchedulingConfig",
-        "ch.admin.bit.jeap.messaging.transactionaloutbox.transaction.OutboxTransactionConfig"
+        "ch.admin.bit.jeap.messaging.transactionaloutbox.transaction.OutboxTransactionConfig",
+        "ch.admin.bit.jeap.messaging.transactionaloutbox.headers.OutboxMessageHeadersConfiguration"
 })
 class KafkaArchivedArtifactCreatedEventDisabledIT extends PostgresTestContainerBase {
 

@@ -39,7 +39,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
         "ch.admin.bit.jeap.messaging.transactionaloutbox.messaging.OutboxMessagingConfig",
         "ch.admin.bit.jeap.messaging.transactionaloutbox.metrics.OutboxMetricsConfig",
         "ch.admin.bit.jeap.messaging.transactionaloutbox.scheduling.OutboxSchedulingConfig",
-        "ch.admin.bit.jeap.messaging.transactionaloutbox.transaction.OutboxTransactionConfig"
+        "ch.admin.bit.jeap.messaging.transactionaloutbox.transaction.OutboxTransactionConfig",
+        "ch.admin.bit.jeap.messaging.transactionaloutbox.headers.OutboxMessageHeadersConfiguration"
 })
 @JeapMessageProducerContract(value = SharedArchivedArtifactVersionCreatedEvent.TypeRef.class,
         topic = "archived-artifact-version-created-event-topic", appName = "test")

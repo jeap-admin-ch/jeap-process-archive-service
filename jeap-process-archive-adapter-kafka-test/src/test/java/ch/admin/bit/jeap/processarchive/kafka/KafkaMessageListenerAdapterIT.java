@@ -56,7 +56,8 @@ import static org.mockito.Mockito.*;
         "ch.admin.bit.jeap.messaging.transactionaloutbox.messaging.OutboxMessagingConfig",
         "ch.admin.bit.jeap.messaging.transactionaloutbox.metrics.OutboxMetricsConfig",
         "ch.admin.bit.jeap.messaging.transactionaloutbox.scheduling.OutboxSchedulingConfig",
-        "ch.admin.bit.jeap.messaging.transactionaloutbox.transaction.OutboxTransactionConfig"
+        "ch.admin.bit.jeap.messaging.transactionaloutbox.transaction.OutboxTransactionConfig",
+        "ch.admin.bit.jeap.messaging.transactionaloutbox.headers.OutboxMessageHeadersConfiguration"
 })
 @ExtendWith(MockitoExtension.class)
 @ExtendWith(OutputCaptureExtension.class)

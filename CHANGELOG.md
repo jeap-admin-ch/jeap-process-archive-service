@@ -7,6 +7,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [27.0.0] - 2026-12-16
 
+### Changed
+- Added the `deferred_message_header` table (migration `V5__create_deferred_message_header.sql`), which is required by jeap-messaging-outbox 19.0.0.
+
 ### Dependencies
 - **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.7.0 → 43.0.0 (major)
 - **ch.admin.bit.jeap:jeap-process-archive-reader**: 10.3.0 → 10.4.0 (minor)
